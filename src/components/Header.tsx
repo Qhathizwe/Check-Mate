@@ -40,7 +40,8 @@ const styles = StyleSheet.create({
   title: {
     fontSize: 27,
     fontWeight: "bold",
-    color: colors.black,
+    color: colors.primaryDark,
+    fontFamily: "Futura",
   },
   subtitle: {
     fontSize: 14,
